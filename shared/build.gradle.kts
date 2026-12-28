@@ -5,6 +5,7 @@ plugins {
     alias(libs.plugins.androidMultiplatformLibrary)
     alias(libs.plugins.composeMultiplatform)
     alias(libs.plugins.composeCompiler)
+    alias(libs.plugins.cocoapods)
 }
 
 kotlin {
@@ -15,6 +16,24 @@ kotlin {
         iosTarget.binaries.framework {
             baseName = "Shared"
             isStatic = true
+        }
+    }
+
+    cocoapods {
+        summary = "Kotlin Multiplatform shared module"
+        homepage = "https://github.com/yourusername/yourproject"
+        version = "1.0"
+        ios.deploymentTarget = "15.4" // Set minimum iOS version
+        podfile = project.file("../iosApp/Podfile")
+
+        framework {
+            baseName = "Shared" // This will be your framework name
+            isStatic = true
+        }
+        // Add GoogleSignIn pod dependency
+        pod("GoogleSignIn") {
+            version = "9.0.0"
+            extraOpts += listOf("-compiler-option", "-fmodules")
         }
     }
     android {
@@ -44,6 +63,14 @@ kotlin {
         androidMain.dependencies {
             implementation(libs.compose.uiToolingPreview)
             implementation(libs.compose.uiTooling)
+
+            implementation(libs.play.services.auth)
+
+            // Credential Manager (recommended approach)
+            implementation(libs.androidx.credentials)
+            implementation(libs.androidx.credentials.play.services.auth)
+            implementation(libs.googleid)
+            implementation(libs.play.services.safetynet)
         }
         commonMain.dependencies {
             implementation(libs.compose.runtime)
@@ -54,6 +81,7 @@ kotlin {
             implementation(libs.compose.uiToolingPreview)
             implementation(libs.androidx.lifecycle.viewmodelCompose)
             implementation(libs.androidx.lifecycle.runtimeCompose)
+            implementation(libs.gitlive.firebase.crashlytics)
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)

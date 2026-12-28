@@ -4,5 +4,16 @@
 <dict>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
+	<key>GIDClientID</key>
+	<string>276567986883-dq6qmveoa6vbuk4imp01hnnknrpq0iod.apps.googleusercontent.com</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>com.googleusercontent.apps.276567986883-dq6qmveoa6vbuk4imp01hnnknrpq0iod</string>
+            </array>
+        </dict>
+    </array>
 </dict>
 </plist>

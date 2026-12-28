@@ -6,94 +6,162 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		617062D71F38F9B19511F314 = {
+			isa = PBXBuildFile;
+			fileRef = 06B74AEB22C053583FF62866;
+		};
+		8B98848F4A7632AF3A356432 = {
+			isa = PBXBuildFile;
+			productRef = 0BBB9A00443F8A219B3F7BA7;
+		};
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		FFDD313FCFD9143DCED91D39 /* AnbuMLA.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AnbuMLA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		06B74AEB22C053583FF62866 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.framework;
+			includeInIndex = 0;
+			path = Pods_iosApp.framework;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		EB19CE79F83D08ED2F9CA181 = {
+			isa = PBXFileReference;
+			includeInIndex = 1;
+			lastKnownFileType = text.xcconfig;
+			name = "Pods-iosApp.debug.xcconfig";
+			path = "Target Support Files/Pods-iosApp/Pods-iosApp.debug.xcconfig";
+			sourceTree = "<group>";
+		};
+		FF7821A7E8453A06E60582E5 = {
+			isa = PBXFileReference;
+			includeInIndex = 1;
+			lastKnownFileType = text.xcconfig;
+			name = "Pods-iosApp.release.xcconfig";
+			path = "Target Support Files/Pods-iosApp/Pods-iosApp.release.xcconfig";
+			sourceTree = "<group>";
+		};
+		FFDD313FCFD9143DCED91D39 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = AnbuMLA.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		8037170F17FF7AE2CEB2EF14 /* Exceptions for "iosApp" folder in "iosApp" target */ = {
+		8037170F17FF7AE2CEB2EF14 = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 4026E484ED1434A9CA9B28E6 /* iosApp */;
+			target = 4026E484ED1434A9CA9B28E6;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		8707EEB69F5F2DA172BCEDC6 /* iosApp */ = {
+		713EC818FFB53A3D1BC71847 = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				8037170F17FF7AE2CEB2EF14 /* Exceptions for "iosApp" folder in "iosApp" target */,
 			);
-			path = iosApp;
+			path = Configuration;
 			sourceTree = "<group>";
 		};
-		713EC818FFB53A3D1BC71847 /* Configuration */ = {
+		8707EEB69F5F2DA172BCEDC6 = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Configuration;
+			exceptions = (
+				8037170F17FF7AE2CEB2EF14,
+			);
+			path = iosApp;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		22CDFE9F7775A92D82B368AC /* Frameworks */ = {
+		22CDFE9F7775A92D82B368AC = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				617062D71F38F9B19511F314,
+				8B98848F4A7632AF3A356432,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		31EB50FDD022F17910832D9C = {
+			isa = PBXGroup;
+			children = (
+				06B74AEB22C053583FF62866,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		386B3334DC992C18CAEBC308 = {
+			isa = PBXGroup;
+			children = (
+				FFDD313FCFD9143DCED91D39,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
 		841B586393D9B1856B1E4113 = {
 			isa = PBXGroup;
 			children = (
-				713EC818FFB53A3D1BC71847 /* Configuration */,
-				8707EEB69F5F2DA172BCEDC6 /* iosApp */,
-				386B3334DC992C18CAEBC308 /* Products */,
+				713EC818FFB53A3D1BC71847,
+				8707EEB69F5F2DA172BCEDC6,
+				386B3334DC992C18CAEBC308,
+				FDB012B68310E1AB2A840411,
+				31EB50FDD022F17910832D9C,
 			);
 			sourceTree = "<group>";
 		};
-		386B3334DC992C18CAEBC308 /* Products */ = {
+		FDB012B68310E1AB2A840411 = {
 			isa = PBXGroup;
 			children = (
-				FFDD313FCFD9143DCED91D39 /* AnbuMLA.app */,
+				EB19CE79F83D08ED2F9CA181,
+				FF7821A7E8453A06E60582E5,
 			);
-			name = Products;
+			name = Pods;
+			path = Pods;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		4026E484ED1434A9CA9B28E6 /* iosApp */ = {
+		4026E484ED1434A9CA9B28E6 = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 742998F49CCE53BECEAC6D99 /* Build configuration list for PBXNativeTarget "iosApp" */;
+			buildConfigurationList = 742998F49CCE53BECEAC6D99;
 			buildPhases = (
-				B34AB566BF32B25D91FA9663 /* Compile Kotlin Framework */,
-				0168DA47F75A21B8E0910943 /* Sources */,
-				22CDFE9F7775A92D82B368AC /* Frameworks */,
-				B9167FD0C820998E5D7221F7 /* Resources */,
+				FD0C055E2110F1046C487CDD,
+				B34AB566BF32B25D91FA9663,
+				0168DA47F75A21B8E0910943,
+				22CDFE9F7775A92D82B368AC,
+				B9167FD0C820998E5D7221F7,
+				274679918C87C8EE18D4FECF,
+				003D5B5065F7EAFAE1E04FC2,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				8707EEB69F5F2DA172BCEDC6 /* iosApp */,
+				8707EEB69F5F2DA172BCEDC6,
 			);
 			name = iosApp;
 			packageProductDependencies = (
+				0BBB9A00443F8A219B3F7BA7,
 			);
 			productName = iosApp;
-			productReference = FFDD313FCFD9143DCED91D39 /* AnbuMLA.app */;
+			productReference = FFDD313FCFD9143DCED91D39;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		EA3A36E663EFAFA7B3A03BD8 /* Project object */ = {
+		EA3A36E663EFAFA7B3A03BD8 = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
@@ -105,7 +173,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 0B8195B881D0C862F1D987DA /* Build configuration list for PBXProject "iosApp" */;
+			buildConfigurationList = 0B8195B881D0C862F1D987DA;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -114,18 +182,21 @@
 			);
 			mainGroup = 841B586393D9B1856B1E4113;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				81DD596E3E02FCF733ED4EA2,
+			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 386B3334DC992C18CAEBC308 /* Products */;
+			productRefGroup = 386B3334DC992C18CAEBC308;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				4026E484ED1434A9CA9B28E6 /* iosApp */,
+				4026E484ED1434A9CA9B28E6,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		B9167FD0C820998E5D7221F7 /* Resources */ = {
+		B9167FD0C820998E5D7221F7 = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -135,7 +206,49 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		B34AB566BF32B25D91FA9663 /* Compile Kotlin Framework */ = {
+		003D5B5065F7EAFAE1E04FC2 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-iosApp/Pods-iosApp-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-iosApp/Pods-iosApp-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-iosApp/Pods-iosApp-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		274679918C87C8EE18D4FECF = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-iosApp/Pods-iosApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-iosApp/Pods-iosApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-iosApp/Pods-iosApp-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		B34AB566BF32B25D91FA9663 = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
 			buildActionMask = 2147483647;
@@ -154,10 +267,32 @@
 			shellPath = /bin/sh;
 			shellScript = "if [ \"YES\" = \"$OVERRIDE_KOTLIN_BUILD_IDE_SUPPORTED\" ]; then\n  echo \"Skipping Gradle build task invocation due to OVERRIDE_KOTLIN_BUILD_IDE_SUPPORTED environment variable set to \\\"YES\\\"\"\n  exit 0\nfi\ncd \"$SRCROOT/..\"\n./gradlew :shared:embedAndSignAppleFrameworkForXcode\n";
 		};
+		FD0C055E2110F1046C487CDD = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-iosApp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		0168DA47F75A21B8E0910943 /* Sources */ = {
+		0168DA47F75A21B8E0910943 = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -167,9 +302,9 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		A64FCA7EC7F6A48F5561CA6D /* Debug */ = {
+		A64FCA7EC7F6A48F5561CA6D = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReferenceAnchor = 713EC818FFB53A3D1BC71847 /* Configuration */;
+			baseConfigurationReferenceAnchor = 713EC818FFB53A3D1BC71847;
 			baseConfigurationReferenceRelativePath = Config.xcconfig;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -232,9 +367,67 @@
 			};
 			name = Debug;
 		};
-		E5747D079F6442E79F5CB078 /* Release */ = {
+		BF49AD4BBB5841F95CC37C65 = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReferenceAnchor = 713EC818FFB53A3D1BC71847 /* Configuration */;
+			baseConfigurationReference = EB19CE79F83D08ED2F9CA181;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"iosApp/Preview Content\"";
+				DEVELOPMENT_TEAM = "${TEAM_ID}";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iosApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C6D855BF1DDBE34DE0B9FA47 = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FF7821A7E8453A06E60582E5;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"iosApp/Preview Content\"";
+				DEVELOPMENT_TEAM = "${TEAM_ID}";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iosApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E5747D079F6442E79F5CB078 = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 713EC818FFB53A3D1BC71847;
 			baseConfigurationReferenceRelativePath = Config.xcconfig;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -290,84 +483,42 @@
 			};
 			name = Release;
 		};
-		BF49AD4BBB5841F95CC37C65 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ARCHS = arm64;
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"iosApp/Preview Content\"";
-				DEVELOPMENT_TEAM = "${TEAM_ID}";
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = iosApp/Info.plist;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		C6D855BF1DDBE34DE0B9FA47 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ARCHS = arm64;
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"iosApp/Preview Content\"";
-				DEVELOPMENT_TEAM = "${TEAM_ID}";
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = iosApp/Info.plist;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		0B8195B881D0C862F1D987DA /* Build configuration list for PBXProject "iosApp" */ = {
+		0B8195B881D0C862F1D987DA = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A64FCA7EC7F6A48F5561CA6D /* Debug */,
-				E5747D079F6442E79F5CB078 /* Release */,
+				A64FCA7EC7F6A48F5561CA6D,
+				E5747D079F6442E79F5CB078,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		742998F49CCE53BECEAC6D99 /* Build configuration list for PBXNativeTarget "iosApp" */ = {
+		742998F49CCE53BECEAC6D99 = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				BF49AD4BBB5841F95CC37C65 /* Debug */,
-				C6D855BF1DDBE34DE0B9FA47 /* Release */,
+				BF49AD4BBB5841F95CC37C65,
+				C6D855BF1DDBE34DE0B9FA47,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		81DD596E3E02FCF733ED4EA2 = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = KotlinMultiplatformLinkedPackage;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0BBB9A00443F8A219B3F7BA7 = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KotlinMultiplatformLinkedPackage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = EA3A36E663EFAFA7B3A03BD8 /* Project object */;
+	rootObject = EA3A36E663EFAFA7B3A03BD8;
 }

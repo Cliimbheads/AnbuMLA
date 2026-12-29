@@ -5,7 +5,6 @@ plugins {
     alias(libs.plugins.androidMultiplatformLibrary)
     alias(libs.plugins.composeMultiplatform)
     alias(libs.plugins.composeCompiler)
-    alias(libs.plugins.cocoapods)
 }
 
 kotlin {
@@ -19,22 +18,23 @@ kotlin {
         }
     }
 
-    cocoapods {
-        summary = "Kotlin Multiplatform shared module"
-        homepage = "https://github.com/yourusername/yourproject"
-        version = "1.0"
-        ios.deploymentTarget = "15.4" // Set minimum iOS version
-        podfile = project.file("../iosApp/Podfile")
+    swiftPMDependencies {
+        iosMinimumDeploymentTarget.set("15.4")
 
-        framework {
-            baseName = "Shared" // This will be your framework name
-            isStatic = true
-        }
-        // Add GoogleSignIn pod dependency
-        pod("GoogleSignIn") {
-            version = "9.0.0"
-            extraOpts += listOf("-compiler-option", "-fmodules")
-        }
+        swiftPackage(
+            url = url("https://github.com/google/GoogleSignIn-iOS.git"),
+            version = from("10.0.0"),
+            products = listOf(product("GoogleSignIn")),
+        )
+        swiftPackage(
+            url = url("https://github.com/firebase/firebase-ios-sdk.git"),
+            version = from("13.1.1"),
+            products = listOf(
+                product("FirebaseAuth"),
+                product("FirebaseAnalytics"),
+                product("FirebaseMessaging"),
+            ),
+        )
     }
     android {
         namespace = "com.cliimbheads.anbumla.shared"
@@ -63,6 +63,7 @@ kotlin {
         androidMain.dependencies {
             implementation(libs.compose.uiToolingPreview)
             implementation(libs.compose.uiTooling)
+            implementation(libs.firebase.auth)
 
             implementation(libs.play.services.auth)
 

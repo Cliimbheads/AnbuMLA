@@ -1,6 +1,6 @@
 package com.cliimbheads.anbumla.auth
 
-import cocoapods.GoogleSignIn.GIDSignIn
+import swiftPMImport.AnbuMLA.shared.GIDSignIn
 import dev.gitlive.firebase.Firebase
 import dev.gitlive.firebase.crashlytics.crashlytics
 import kotlinx.cinterop.ExperimentalForeignApi
